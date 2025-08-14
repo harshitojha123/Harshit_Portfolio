@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harshit Ojha — Portfolio</title>
+  <meta name="description" content="Harshit Ojha — full-stack developer focused on React, Node.js, Docker, and cloud (AWS, Azure). Selected projects, skills, and contact." />
+  <meta name="theme-color" content="#0b0d10"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Harshit Ojha — Portfolio" />
+  <meta property="og:description" content="Projects in web, cloud, and blockchain. Contact for freelance or full-time." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/preview.jpg" />
+
+  <link rel="icon" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Harshit Ojha",
+    "jobTitle": "Full-stack Developer",
+    "email": "mailto:harshit.khurana.6204@gmail.com",
+    "telephone": "+916204227251",
+    "url": "https://github.com/harshitojha123",
+    "sameAs": [
+      "https://www.linkedin.com/in/harshit-ojha-b7431527a/",
+      "https://github.com/harshitojha123",
+      "https://leetcode.com/u/Harshitojha1/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="container nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand__dot" aria-hidden="true"></span> Harshit Ojha
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="nav__menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn small">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌓</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero__copy">
+        <h1>Hi, I’m <span class="accent">Harshit</span> — I build fast, reliable apps for the web & cloud.</h1>
+        <p class="tagline">React • Node.js • Docker • AWS/Azure • Solidity</p>
+        <div class="hero__cta">
+          <a class="btn primary" href="#projects">See projects</a>
+          <a class="btn" href="assets/Harshit_Ojha_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        </div>
+        <ul class="quick-facts">
+          <li>Delhi, India</li>
+          <li><a href="tel:+916204227251">+91 6204227251</a></li>
+          <li><a href="mailto:harshit.khurana.6204@gmail.com">harshit.khurana.6204@gmail.com</a></li>
+        </ul>
+      </div>
+      <picture class="hero__image">
+        <img src="assets/img/portrait.jpg" alt="Portrait of Harshit Ojha" loading="lazy"/>
+      </picture>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects container section">
+      <div class="section__head">
+        <h2>Selected projects</h2>
+        <div class="filters" role="tablist" aria-label="Project filters">
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="web" role="tab">Web</button>
+          <button class="chip" data-filter="cloud" role="tab">Cloud</button>
+          <button class="chip" data-filter="blockchain" role="tab">Blockchain</button>
+          <button class="chip" data-filter="other" role="tab">Other</button>
+        </div>
+      </div>
+      <div id="projectGrid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills container section">
+      <h2>Skills & Tools</h2>
+      <div class="skills__grid">
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul class="bullet"><li>React, Redux</li><li>HTML, CSS</li><li>Accessibility (WCAG)</li></ul>
+        </div>
+        <div class="card">
+          <h3>Backend & DB</h3>
+          <ul class="bullet"><li>Node.js</li><li>MongoDB, MySQL</li><li>REST APIs</li></ul>
+        </div>
+        <div class="card">
+          <h3>Cloud & DevOps</h3>
+          <ul class="bullet"><li>AWS, Azure</li><li>Docker</li><li>CI/CD basics</li></ul>
+        </div>
+        <div class="card">
+          <h3>Other</h3>
+          <ul class="bullet"><li>Solidity / Ethereum</li><li>Linux</li><li>Git/GitHub</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about container section">
+      <h2>About</h2>
+      <p>
+        B.Tech CSE (CCVT), UPES (2021–2025). I ship production-ready UIs, scalable services, and
+        containerized deployments. I like clean systems, meaningful metrics, and clear communication.
+      </p>
+      <div class="logos">
+        <span class="logo">AWS</span><span class="logo">Azure</span><span class="logo">Docker</span><span class="logo">React</span>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container section">
+      <h2>Contact</h2>
+      <form class="contact__form" name="contact" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Don’t fill this out if you're human: <input name="bot-field" /></label></p>
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn primary" type="submit">Send</button>
+        <p class="muted small">
+          Prefer email? <a href="mailto:harshit.khurana.6204@gmail.com">harshit.khurana.6204@gmail.com</a> ·
+          <a href="https://www.linkedin.com/in/harshit-ojha-b7431527a/" target="_blank" rel="noopener">LinkedIn</a> ·
+          <a href="https://github.com/harshitojha123" target="_blank" rel="noopener">GitHub</a> ·
+          <a href="https://leetcode.com/u/Harshitojha1/" target="_blank" rel="noopener">LeetCode</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Harshit Ojha</p>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/harshit-ojha-b7431527a/" aria-label="LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/harshitojha123" aria-label="GitHub" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://leetcode.com/u/Harshitojha1/" aria-label="LeetCode" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+      <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <!-- Project data -->
+  <script>
+    window.PORTFOLIO_PROJECTS = [
+      {
+        "title": "Inventory Management System (PWA)",
+        "role": "Project Intern — IBM",
+        "year": "2024",
+        "thumb": "assets/img/sample-1.jpg",
+         "images": [
+    "https://drive.google.com/uc?export=view&id=1vwGWaxxd53h4hBJ-IxWTwGdnLzua_eZY"
+  ],
+        "summary": "Real-time tracking of raw, semi-finished, and finished goods. Docker on AWS EC2; CloudWatch monitoring.",
+        "tags": ["React","Redux","Node.js","MongoDB","Docker","AWS"],
+        "category": "cloud",
+        "links": []
+      },
+      {
+        "title": "Secure Voting System",
+        "role": "Full-stack Developer",
+        "year": "2024",
+        "thumb": "assets/img/sample-2.jpg",
+        "images": ["assets/img/sample-2.jpg"],
+        "summary": "Blockchain voting: Solidity smart contracts, React front-end, deployed via Docker on AWS.",
+        "tags": ["React","Solidity","Ethereum","Docker","AWS"],
+        "category": "blockchain",
+        "links": [{"label":"Live","url":"#"}]
+      },
+      {
+        "title": "Gammers — Gaming Platform",
+        "role": "Developer",
+        "year": "2023",
+        "thumb": "assets/img/sample-3.jpg",
+        "images": ["assets/img/sample-3.jpg"],
+        "summary": "Unified gaming platform with Firebase auth and DynamoDB.",
+        "tags": ["HTML","CSS","JavaScript","Firebase","DynamoDB"],
+        "category": "web",
+        "links": []
+      },
+      {
+        "title": "QuickDeploy_v2",
+        "role": "Contributor",
+        "year": "2025",
+        "thumb": "assets/img/sample-1.jpg",
+        "images": ["assets/img/sample-1.jpg"],
+        "summary": "QuickDeploy (Frontend + Services) to simplify deployment workflows.",
+        "tags": ["Frontend","Services","Deployment"],
+        "category": "cloud",
+        "links": [{"label":"GitHub Repo","url":"https://github.com/ajaysaini10/QuickDeploy_v2"}]
+      }
+    ];
+  </script>
+
+  <!-- Modal markup -->
+  <dialog id="projectModal" class="modal" aria-labelledby="modalTitle">
+    <button class="modal__close" aria-label="Close">✕</button>
+    <div class="modal__content">
+      <div class="modal__media">
+        <img id="modalImg" alt="Project image">
+        <div id="modalThumbs" class="tags" style="padding: .5rem"></div>
+      </div>
+      <div class="modal__body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalSummary" class="muted"></p>
+        <ul id="modalTags" class="tags" style="margin:.5rem 0 0 0;"></ul>
+        <div id="modalLinks" class="modal__links" style="margin-top:.5rem;"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Inline main.js (filters + modal) -->
+  <script>
+  (function () {
+    // Theme + year
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme');
+    if (saved === 'light') root.classList.add('light');
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // Toggle theme
+    document.getElementById('themeToggle')?.addEventListener('click', () => {
+      root.classList.toggle('light');
+      localStorage.setItem('theme', root.classList.contains('light') ? 'light' : 'dark');
+    });
+
+    // Mobile nav
+    const navToggle = document.querySelector('.nav__toggle');
+    const nav = document.querySelector('.nav');
+    navToggle?.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('nav--open');
+    });
+
+    // ----- Projects grid -----
+    const data = Array.isArray(window.PORTFOLIO_PROJECTS) ? window.PORTFOLIO_PROJECTS : [];
+    const grid = document.getElementById('projectGrid');
+
+    function render(filter = 'all') {
+      const filtered = data.filter(p => (filter === 'all' ? true : p.category === filter));
+      grid.innerHTML = filtered.map(p => {
+        const id = data.indexOf(p); // original index
+        return `
+          <article class="card project" data-id="${id}" tabindex="0" role="button" aria-label="Open ${p.title}">
+            <img src="${p.thumb}" alt="${p.title} preview" loading="lazy"/>
+            <div class="project__meta">
+              <h3>${p.title}</h3>
+              <span>${p.year ?? ''}</span>
+            </div>
+            <p class="project__summary">${p.summary ?? ''}</p>
+            <div class="project__tags">
+              ${(p.tags || []).map(t => `<span class="tag">${t}</span>`).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+    render();
+
+    // Filters
+    document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('is-active'));
+      chip.classList.add('is-active');
+      render(chip.dataset.filter);
+      attachCardHandlers(); // rebind after rerender
+    }));
+
+    // ----- Modal logic -----
+    const modal = document.getElementById('projectModal');
+    const btnClose = modal.querySelector('.modal__close');
+    const mImg = document.getElementById('modalImg');
+    const mThumbs = document.getElementById('modalThumbs');
+    const mTitle = document.getElementById('modalTitle');
+    const mSummary = document.getElementById('modalSummary');
+    const mTags = document.getElementById('modalTags');
+    const mLinks = document.getElementById('modalLinks');
+
+    function openModal(idx) {
+      const p = data[idx];
+      if (!p) return;
+
+      mTitle.textContent = p.title || '';
+      mSummary.textContent = p.summary || '';
+      mTags.innerHTML = (p.tags || []).map(t => `<li class="tag">${t}</li>`).join('');
+      mLinks.innerHTML = (p.links || []).map(l => `<a class="btn" href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`).join('');
+
+      // Gallery
+      const imgs = Array.isArray(p.images) && p.images.length ? p.images : [p.thumb];
+      mImg.src = imgs[0];
+      mImg.alt = p.title + ' image';
+      mThumbs.innerHTML = imgs.map((src, i) =>
+        `<button class="tag" data-src="${src}" aria-pressed="${i===0?'true':'false'}">${i+1}</button>`
+      ).join('');
+      mThumbs.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          mImg.src = btn.dataset.src;
+          mThumbs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed','false'));
+          btn.setAttribute('aria-pressed','true');
+        });
+      });
+
+      modal.showModal();
+      btnClose.focus();
+    }
+
+    function closeModal() {
+      if (modal.open) modal.close();
+    }
+
+    btnClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      const rect = modal.querySelector('.modal__content').getBoundingClientRect();
+      const inDialog = (e.clientX >= rect.left && e.clientX <= rect.right &&
+                        e.clientY >= rect.top && e.clientY <= rect.bottom);
+      if (!inDialog) closeModal();
+    });
+    modal.addEventListener('cancel', (e) => { e.preventDefault(); closeModal(); }); // Esc key
+
+    function attachCardHandlers() {
+      document.querySelectorAll('.project').forEach(card => {
+        const idx = Number(card.getAttribute('data-id'));
+        card.addEventListener('click', () => openModal(idx));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(idx); }
+        });
+      });
+    }
+    attachCardHandlers();
+  })();
+  </script>
+</body>
+</html>
